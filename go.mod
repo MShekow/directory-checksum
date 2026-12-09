@@ -2,7 +2,7 @@ module github.com/MShekow/directory-checksum
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/go-errors/errors v1.5.1
